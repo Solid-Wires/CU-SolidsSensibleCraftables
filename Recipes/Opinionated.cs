@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using CUCoreLib.Helpers;
 using CUCoreLib.Registries;
 
 namespace SolidsSensibleCraftables
@@ -84,6 +85,11 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(0.0f) { quality = new CraftingQuality("cutting"), destroyItem = false },
                 }
             });
+
+            // Recipe for makeshift headlamp will only require foliage instead of a stiff carcass
+            //  Since it doesn't offer any protection. Buffed int requirement to 1.
+            // Currently CUCoreLib doesn't support editing recipes as of observing latest stable release (1.1)
+            //  Will be implemented when 1.2 is marked as stable
         }
 
         public void RegisterNewProperties()
