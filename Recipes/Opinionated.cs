@@ -85,7 +85,7 @@ namespace SolidsSensibleCraftables
             Plugin.Logger.LogInfo("All opinionated recipes finished registering.");
         }
 
-        public void RegisterNewQualities()
+        public void RegisterNewProperties()
         {
             throw new System.NotImplementedException();
         }

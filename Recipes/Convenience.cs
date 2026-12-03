@@ -12,7 +12,7 @@ namespace SolidsSensibleCraftables
         public ConvenienceRecipes()
         {
             RegisterNewCombinations();
-            RegisterNewQualities();
+            RegisterNewProperties();
         }
 
         public void RegisterNewCombinations()
@@ -65,7 +65,7 @@ namespace SolidsSensibleCraftables
             Plugin.Logger.LogInfo("All convenience recipes finished registering.");
         }
 
-        public void RegisterNewQualities()
+        public void RegisterNewProperties()
         {
             // Dry foliage now has flammable quality
             CUCoreUtils.EditVanillaItem("dryfoliage", info =>

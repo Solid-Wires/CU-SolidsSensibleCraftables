@@ -5,6 +5,6 @@ namespace SolidsSensibleCraftables
     {
         void RegisterNewCombinations();
 
-        void RegisterNewQualities();
+        void RegisterNewProperties();
     }
 }
