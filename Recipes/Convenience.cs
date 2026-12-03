@@ -13,7 +13,10 @@ namespace SolidsSensibleCraftables
         {
             RegisterNewCombinations();
             RegisterNewProperties();
+            ((IRecipeModGroup)this).LogFinished();
         }
+
+        public string GetGroupName() => "Convenience";
 
         public void RegisterNewCombinations()
         {
@@ -61,8 +64,6 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(0.0f) { quality = new CraftingQuality("cutting"), destroyItem = false }
                 }
             });
-
-            Plugin.Logger.LogInfo("All convenience recipes finished registering.");
         }
 
         public void RegisterNewProperties()

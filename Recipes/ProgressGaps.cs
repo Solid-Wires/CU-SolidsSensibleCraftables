@@ -6,10 +6,14 @@ namespace SolidsSensibleCraftables
     // Recipes that could be argued that they are missing which could improve the game's progression from their additions
     public sealed class ProgressGapRecipes : IRecipeModGroup
     {
+
         public ProgressGapRecipes()
         {
             RegisterNewCombinations();
+            ((IRecipeModGroup)this).LogFinished();
         }
+
+        public string GetGroupName() => "Progression Gap";
 
         public void RegisterNewCombinations()
         {
@@ -73,8 +77,6 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(0.0f) { quality = new CraftingQuality("hammering"), destroyItem = false }
                 }
             });
-
-            Plugin.Logger.LogInfo("All progression gap recipes finished registering.");
         }
 
         public void RegisterNewProperties()

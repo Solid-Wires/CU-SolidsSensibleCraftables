@@ -10,7 +10,10 @@ namespace SolidsSensibleCraftables
         public OpinionatedRecipes()
         {
             RegisterNewCombinations();
+            ((IRecipeModGroup)this).LogFinished();
         }
+
+        public string GetGroupName() => "Opinionated";
 
         public void RegisterNewCombinations()
         {
@@ -81,8 +84,6 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(0.0f) { quality = new CraftingQuality("cutting"), destroyItem = false },
                 }
             });
-
-            Plugin.Logger.LogInfo("All opinionated recipes finished registering.");
         }
 
         public void RegisterNewProperties()
