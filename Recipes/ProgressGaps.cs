@@ -4,9 +4,14 @@ using CUCoreLib.Registries;
 namespace SolidsSensibleCraftables
 {
     // Recipes that could be argued that they are missing which could improve the game's progression from their additions
-    public class ProgressGapRecipes()
+    public sealed class ProgressGapRecipes : IRecipeModGroup
     {
-        public static void Register()
+        public ProgressGapRecipes()
+        {
+            RegisterNewCombinations();
+        }
+
+        public void RegisterNewCombinations()
         {
             // Ability to create a fanny pack. Because it is conceptually very simple and ingenius - a pouch on your
             //  abdomen for various medical supplies and the like, similar to your belt. 
@@ -70,6 +75,11 @@ namespace SolidsSensibleCraftables
             });
 
             Plugin.Logger.LogInfo("All progression gap recipes finished registering.");
+        }
+
+        public void RegisterNewQualities()
+        {
+            throw new System.NotImplementedException();
         }
     }
 }

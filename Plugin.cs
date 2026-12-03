@@ -20,9 +20,9 @@ public class Plugin : BaseUnityPlugin
         Instance = this;
         
         // Register all recipes
-        ConvenienceRecipes.Register();
-        ProgressGapRecipes.Register();
-        OpinionatedRecipes.Register();
+        new ConvenienceRecipes();
+        new ProgressGapRecipes();
+        new OpinionatedRecipes();
 
         Logger.LogInfo("Loaded!");
     }

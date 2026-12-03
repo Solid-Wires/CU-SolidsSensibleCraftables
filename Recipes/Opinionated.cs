@@ -5,9 +5,14 @@ namespace SolidsSensibleCraftables
 {
     // Recipes which the dev would likely disagree with and I can't really make them work very well but I wanted to
     //  add these in anyways because I still wish these recipes could be here in some way
-    public class OpinionatedRecipes()
+    public sealed class OpinionatedRecipes : IRecipeModGroup
     {
-        public static void Register()
+        public OpinionatedRecipes()
+        {
+            RegisterNewCombinations();
+        }
+
+        public void RegisterNewCombinations()
         {
             // Ability to create the leg pouch.
             //  Can be crafted alongside the same time frame as material pouch
@@ -78,6 +83,11 @@ namespace SolidsSensibleCraftables
             });
 
             Plugin.Logger.LogInfo("All opinionated recipes finished registering.");
+        }
+
+        public void RegisterNewQualities()
+        {
+            throw new System.NotImplementedException();
         }
     }
 }

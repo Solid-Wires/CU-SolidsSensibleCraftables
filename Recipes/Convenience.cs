@@ -1,13 +1,21 @@
 using System.Collections.Generic;
 using BepInEx.Logging;
+using CUCoreLib.Helpers;
 using CUCoreLib.Registries;
 
 namespace SolidsSensibleCraftables
 {
+    
     // Recipes specifically for issues related to consistencies for missing interactability with the environment
-    public class ConvenienceRecipes()
+    public sealed class ConvenienceRecipes : IRecipeModGroup
     {
-        public static void Register()
+        public ConvenienceRecipes()
+        {
+            RegisterNewCombinations();
+            RegisterNewQualities();
+        }
+
+        public void RegisterNewCombinations()
         {
             // Groundwater from aquapples using a cutting tool
             //  The conversion isn't perfect so you lose a little bit of water mass but you get
@@ -55,6 +63,15 @@ namespace SolidsSensibleCraftables
             });
 
             Plugin.Logger.LogInfo("All convenience recipes finished registering.");
+        }
+
+        public void RegisterNewQualities()
+        {
+            // Dry foliage now has flammable quality
+            CUCoreUtils.EditVanillaItem("dryfoliage", info =>
+            {
+                info.qualities.Add(new CraftingQuality("flammable"));
+            });
         }
     }
 }
