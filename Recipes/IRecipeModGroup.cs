@@ -1,6 +1,7 @@
 
 namespace SolidsSensibleCraftables
 {
+    // Interface for easily outlining what my recipe groups can do
     public interface IRecipeModGroup
     {
         virtual string GetGroupName() => "Undefined";
