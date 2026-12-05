@@ -85,22 +85,6 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(0.0f) { quality = new CraftingQuality("cutting"), destroyItem = false },
                 }
             });
-
-            // Recipe for makeshift headlamp will only require foliage instead of a stiff carcass
-            //  since it doesn't offer any protection. Buffed int requirement to 1. However, you now
-            //  obviously need at least 90% condition fruit to even consider making this.
-            // Unfortunately as of now the latest nightly available is causing errors on reading the recipe so
-            //  this only lowers the INT requirement to 1 for now.
-            CUCoreUtils.EditRecipe("makeshiftheadlamp", recipe =>
-            {
-                recipe.INT = 1;
-                // recipe.items = new List<RecipeItem>
-                // {
-                //     new RecipeItem(0.0f) { quality = new CraftingQuality("foliage") },
-                //     new RecipeItem(0.9f) { specificId = "glowplantfruit" },
-                //     new RecipeItem(0.0f) { specificId = "rope" },
-                // };
-            });
         }
     }
 }
