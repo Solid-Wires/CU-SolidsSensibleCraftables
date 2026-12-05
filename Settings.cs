@@ -13,16 +13,21 @@ namespace SolidsSensibleCraftables
         public static bool FungusChunksToBiochem;
 
         // Progress Gaps
-
+        public static bool CraftableFannyPack;
+        public static bool CraftableTrashBag;
+        public static bool CraftableLighter;
 
         // Opinionated
-
+        public static bool CraftableLegPouch;
+        public static bool CraftableSmallBackpack;
+        public static bool CraftableBandolier;
 
         public ModSettings()
         {
             const string SettingsGUID = "solidssensiblecraftables.settings";
             var tab = ModOptionCategory.Localized($"{SettingsGUID}.category");
             
+            // Conveniences
             ModOptionsRegistry.Register(ModOptionDefinition.Bool($"{SettingsGUID}.aquappletogwater", true)
                 .WithCategory(tab)
                 .OnApply(value => AquapplesToGWater = value));
@@ -35,6 +40,28 @@ namespace SolidsSensibleCraftables
             ModOptionsRegistry.Register(ModOptionDefinition.Bool($"{SettingsGUID}.funguschunktobiochem", true)
                 .WithCategory(tab)
                 .OnApply(value => FungusChunksToBiochem = value));
+            
+            // Progress Gaps
+            ModOptionsRegistry.Register(ModOptionDefinition.Bool($"{SettingsGUID}.craftablefannypack", true)
+                .WithCategory(tab)
+                .OnApply(value => CraftableFannyPack = value));
+            ModOptionsRegistry.Register(ModOptionDefinition.Bool($"{SettingsGUID}.craftabletrashbag", true)
+                .WithCategory(tab)
+                .OnApply(value => CraftableTrashBag = value));
+            ModOptionsRegistry.Register(ModOptionDefinition.Bool($"{SettingsGUID}.craftablelighter", true)
+                .WithCategory(tab)
+                .OnApply(value => CraftableLighter = value));
+
+            // Opinionated
+            ModOptionsRegistry.Register(ModOptionDefinition.Bool($"{SettingsGUID}.craftablelegpouch", true)
+                .WithCategory(tab)
+                .OnApply(value => CraftableLegPouch = value));
+            ModOptionsRegistry.Register(ModOptionDefinition.Bool($"{SettingsGUID}.craftablesmallbackpack", true)
+                .WithCategory(tab)
+                .OnApply(value => CraftableSmallBackpack = value));
+            ModOptionsRegistry.Register(ModOptionDefinition.Bool($"{SettingsGUID}.craftablebandolier", true)
+                .WithCategory(tab)
+                .OnApply(value => CraftableBandolier = value));
         }
     }
 }

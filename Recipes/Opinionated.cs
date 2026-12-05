@@ -38,7 +38,7 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(0.0f) { specificId = "canvas" },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("cutting"), destroyItem = false },
                 }
-            });
+            }, () => ModSettings.CraftableLegPouch);
 
             // Ability to create the small backpack.
             //  I know the large backpack exists but I like playing as SAW-03s and they struggle with encumberance
@@ -63,7 +63,7 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(0.0f) { specificId = "canvas" },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("hammering"), destroyItem = false },
                 }
-            });
+            }, () => ModSettings.CraftableSmallBackpack);
 
             // Ability to create the bandolier.
             //  By the time you discover round manufacturing you should at least think about where you're
@@ -84,7 +84,7 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(0.0f) { specificId = "woodpanel" },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("cutting"), destroyItem = false },
                 }
-            });
+            }, () => ModSettings.CraftableBandolier);
         }
     }
 }

@@ -34,7 +34,7 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(0.0f) { specificId = "biochem", isLiquid = true, minimumCondition = 10.0f },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("cutting"), destroyItem = false },
                 }
-            });
+            }, () => ModSettings.CraftableFannyPack);
 
             // Ability to melt plastic and create a trash bag in case you still don't have any good auxiliary storage
             //  That way, you aren't stuck with foliage bags and at the mercy of bad RNG
@@ -52,7 +52,7 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(0.0f) { specificId = "biochem", isLiquid = true, minimumCondition = 30.0f },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("cutting"), destroyItem = false },
                 }
-            });
+            }, () => ModSettings.CraftableTrashBag);
 
             // Ability to create an okay lighter instead of relying on the abhorrent firestarter
             //  Loosely based off of SillyLKH's recipe but with my own tweaks
@@ -76,7 +76,7 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(0.0f) { quality = new CraftingQuality("cutting"), destroyItem = false },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("hammering"), destroyItem = false }
                 }
-            });
+            }, () => ModSettings.CraftableLighter);
         }
     }
 }
