@@ -102,10 +102,5 @@ namespace SolidsSensibleCraftables
                 // };
             });
         }
-
-        public void RegisterNewProperties()
-        {
-            throw new System.NotImplementedException();
-        }
     }
 }

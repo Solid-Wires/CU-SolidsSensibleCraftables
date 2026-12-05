@@ -12,7 +12,6 @@ namespace SolidsSensibleCraftables
         public ConvenienceRecipes()
         {
             RegisterNewCombinations();
-            RegisterNewProperties();
             ((IRecipeModGroup)this).LogFinished();
         }
 
@@ -84,15 +83,6 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(0.0f) { specificId = "biochem", isLiquid = true, minimumCondition = 40.0f }
                 }
             }, () => ModSettings.FungusChunksToBiochem);
-        }
-
-        public void RegisterNewProperties()
-        {
-            // Dry foliage now has flammable quality
-            CUCoreUtils.EditVanillaItem("dryfoliage", info =>
-            {
-                info.qualities.Add(new CraftingQuality("flammable"));
-            });
         }
     }
 }

@@ -8,8 +8,6 @@ namespace SolidsSensibleCraftables
 
         void RegisterNewCombinations();
 
-        void RegisterNewProperties();
-
         virtual void LogFinished() => Plugin.Logger.LogInfo($"All {GetGroupName()} recipes finished registering.");
     }
 }
