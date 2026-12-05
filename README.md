@@ -1,3 +1,9 @@
+[![GitHub Release](https://img.shields.io/github/v/release/Solid-Wires/CU-SolidsSensibleCraftables?logo=github)](https://github.com/Solid-Wires/CU-SolidsSensibleCraftables/releases)
+[![Nexus Page](https://img.shields.io/endpoint?url=https%3A%2F%2Fgist.githubusercontent.com%2Fradj307%2Fe9a80731ee236cc67fb00b698e75201e%2Fraw%2F5230074dfb1a60fba917a1232f9382fa5cfec5db%2Fendpoint.json)](https://www.nexusmods.com/scavprototype/mods/1218)
+[![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/Solid-Wires/CU-SolidsSensibleCraftables/total?logo=github&color=blue)](https://github.com/Solid-Wires/CU-SolidsSensibleCraftables)
+![Static Badge](https://img.shields.io/badge/game_version-v1.0.2-green)
+![Static Badge](https://img.shields.io/badge/license-MIT-green)
+
 # Description
 Adds various crafting recipes that I thought were missing from the game and I wanted to have them available to extend Casualties: Unknown's progression in crafting. 
 
