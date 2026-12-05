@@ -46,7 +46,7 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(0.0f) { specificId = "stonefruitclosed" },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("hammering", 0.5f), destroyItem = false }
                 }
-            });
+            }, () => ModSettings.OpenStoneFruitWithTool);
 
             // Craftable medical sutures in a similar way to tweezers but requires string
             //  Just like tweezers the craft isn't perfect and it only crafts into 50% condition
@@ -63,7 +63,7 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(0.0f) { quality = new CraftingQuality("hammering"), destroyItem = false },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("cutting"), destroyItem = false }
                 }
-            });
+            }, () => ModSettings.CraftableSutures);
 
             // I would rather edit glowshrooms to drop glowfruit sometimes but I cannot figure out how to edit
             //  building drops without going to extreme measures
@@ -83,7 +83,7 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(0.0f) { specificId = "funguschunk" },
                     new RecipeItem(0.0f) { specificId = "biochem", isLiquid = true, minimumCondition = 40.0f }
                 }
-            });
+            }, () => ModSettings.FungusChunksToBiochem);
         }
 
         public void RegisterNewProperties()
