@@ -1,4 +1,5 @@
-﻿using BepInEx;
+﻿using System.Collections.Generic;
+using BepInEx;
 using BepInEx.Logging;
 
 namespace SolidsSensibleCraftables;
@@ -9,15 +10,18 @@ public class Plugin : BaseUnityPlugin
 {
     public const string ModGUID = "com.solidwires.sensiblecraftables";
     public const string ModName = "Solid's Sensible Craftables";
-    public const string ModVersion = "0.4.2";
+    public const string ModVersion = "0.5.0";
 
     internal static new ManualLogSource Logger;
     public static Plugin Instance { get; private set; }
+
+    public static Dictionary<string, bool> EnabledFeatures;
         
     private void Awake()
     {
         Logger = base.Logger;
         Instance = this;
+        new ModSettings();
         
         // Register all recipes
         new ConvenienceRecipes();
@@ -26,4 +30,6 @@ public class Plugin : BaseUnityPlugin
 
         Logger.LogInfo("Loaded!");
     }
+
+    
 }
