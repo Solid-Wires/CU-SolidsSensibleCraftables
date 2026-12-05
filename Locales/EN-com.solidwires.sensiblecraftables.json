@@ -1,0 +1,29 @@
+{
+  "item": {},
+  "building": {},
+  "moodle": {},
+  "other": {
+    "solidssensiblecraftables.settings.category": "Solid's Sensible Craftables",
+    "solidssensiblecraftables.settings.aquappletogwater": "Aquapples to Groundwater",
+    "solidssensiblecraftables.settings.aquappletogwaterdsc": "Use a cutting tool to slice open the filtering membranes of aquapples for their groundwater.",
+    "solidssensiblecraftables.settings.stonefruitwithtool": "Stone Fruit with Tool",
+    "solidssensiblecraftables.settings.stonefruitwithtooldsc": "Use a hammering tool to smash open stone fruits instead of inefficiently using your mouth.",
+    "solidssensiblecraftables.settings.craftablesutures": "Craftable Medical Sutures",
+    "solidssensiblecraftables.settings.craftablesuturesdsc": "Craft sutures using similar principles to crafting tweezers.",
+    "solidssensiblecraftables.settings.funguschunktobiochem": "Fungus Chunk to Biochem",
+    "solidssensiblecraftables.settings.funguschunktobiochemdsc": "Use a bit of your biochem reserves to duplicate it from a strange process which involves fungus chunks.",
+    "solidssensiblecraftables.settings.craftablefannypack": "Craftable Fanny Pack",
+    "solidssensiblecraftables.settings.craftabletrashbag": "Craftable Trash Bag",
+    "solidssensiblecraftables.settings.craftabletrashbagdsc": "Melt plastic and perform chemical reactions to synthesize a container which looks and feels like a trash bag.",
+    "solidssensiblecraftables.settings.craftablelighter": "Craftable Lighter",
+    "solidssensiblecraftables.settings.craftablelighterdsc": "Remember to bring some oil from the desert layers to craft a poor quality yet practical lighter.",
+    "solidssensiblecraftables.settings.craftablelegpouch": "Craftable Leg Pouch",
+    "solidssensiblecraftables.settings.craftablesmallbackpack": "Craftable Small Backpack",
+    "solidssensiblecraftables.settings.craftablebandolier": "Craftable Bandolier"
+  },
+  "log": {},
+  "command": {},
+  "option": {},
+  "liquid": {},
+  "title": {}
+}
