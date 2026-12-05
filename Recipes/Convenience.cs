@@ -64,6 +64,26 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(0.0f) { quality = new CraftingQuality("cutting"), destroyItem = false }
                 }
             });
+
+            // I would rather edit glowshrooms to drop glowfruit sometimes but I cannot figure out how to edit
+            //  building drops without going to extreme measures
+            // So instead, you can duplicate just a little bit of biochem fluid using fungus chunks. However, the
+            //  recipe requires high INT and only nets you 10 mL of biochem and you need a significant amount of
+            //  it to make more biochem down here. But there's a lot of fungus on layer 7.
+            // A mushroom tree drops a maximum of 14 chunks, so that means you can craft it up to 7 times to get
+            //  back a net of 70 biochem fluid. Not too bad and at least you don't need a campfire.
+            RecipeRegistry.Register(new Recipe
+            {
+                INT = 14,
+                category = Recipes.RecipeCategory.Materials,
+                result = new RecipeResult { id = "biochem", isLiquid = true, resultCondition = 50.0f },
+                items = new List<RecipeItem>
+                {
+                    new RecipeItem(0.0f) { specificId = "funguschunk" },
+                    new RecipeItem(0.0f) { specificId = "funguschunk" },
+                    new RecipeItem(0.0f) { specificId = "biochem", isLiquid = true, minimumCondition = 40.0f }
+                }
+            });
         }
 
         public void RegisterNewProperties()
