@@ -77,6 +77,28 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(0.0f) { quality = new CraftingQuality("hammering"), destroyItem = false }
                 }
             }, () => ModSettings.CraftableLighter);
+
+            // Ability to create the clawpack as an alternative digging tool in contrast to "makeshift digging tool"
+            //  Really almost made alongside pickaxe and machete but good to make if you just can't make either at the moment
+            // Based on its stats, it sits in between the two with higher durability, but do keep in mind that as an
+            //  actual digging tool it loses its durability faster due to less single contact damage in contrast to pickaxe
+            //  and it is a far less efficient cutting tool than machete
+            RecipeRegistry.Register(new Recipe
+            {
+                INT = 11,
+                category = Recipes.RecipeCategory.Utilities,
+                result = new RecipeResult { id = "claws" },
+                items = new List<RecipeItem>
+                {
+                    new RecipeItem(0.0f) { specificId = "scrapcube" },
+                    new RecipeItem(0.0f) { specificId = "scrappanel" },
+                    new RecipeItem(0.0f) { specificId = "scrappanel" },
+                    new RecipeItem(0.0f) { specificId = "scrappanel" },
+                    new RecipeItem(0.0f) { specificId = "biochem", isLiquid = true, minimumCondition = 30.0f },
+                    new RecipeItem(0.0f) { quality = new CraftingQuality("nails"), destroyItem = false },
+                    new RecipeItem(0.0f) { quality = new CraftingQuality("hammering"), destroyItem = false }
+                }
+            }, () => ModSettings.CraftableClawPack);
         }
     }
 }

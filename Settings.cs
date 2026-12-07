@@ -16,6 +16,7 @@ namespace SolidsSensibleCraftables
         public static bool CraftableFannyPack;
         public static bool CraftableTrashBag;
         public static bool CraftableLighter;
+        public static bool CraftableClawPack;
 
         // Opinionated
         public static bool CraftableLegPouch;
@@ -51,6 +52,9 @@ namespace SolidsSensibleCraftables
             ModOptionsRegistry.Register(ModOptionDefinition.Bool($"{SettingsGUID}.craftablelighter", true)
                 .WithCategory(tab)
                 .OnApply(value => CraftableLighter = value));
+            ModOptionsRegistry.Register(ModOptionDefinition.Bool($"{SettingsGUID}.craftableclawpack", true)
+                .WithCategory(tab)
+                .OnApply(value => CraftableClawPack = value));
 
             // Opinionated
             ModOptionsRegistry.Register(ModOptionDefinition.Bool($"{SettingsGUID}.craftablelegpouch", true)
