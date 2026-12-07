@@ -1,3 +1,4 @@
+#pragma warning disable CS0162 // Suppress unreachable code detected
 
 namespace SolidsSensibleCraftables
 {
@@ -8,6 +9,12 @@ namespace SolidsSensibleCraftables
 
         void RegisterNewCombinations();
 
-        virtual void LogFinished() => Plugin.Logger.LogInfo($"All {GetGroupName()} recipes finished registering.");
+        virtual void LogFinished()
+        {
+            if (Plugin.LogVerbose)
+            {
+                Plugin.Logger.LogInfo($"All {GetGroupName()} recipes finished registering.");
+            }
+        }
     }
 }
