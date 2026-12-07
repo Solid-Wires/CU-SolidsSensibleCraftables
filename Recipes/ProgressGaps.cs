@@ -120,8 +120,8 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(0.0f) { specificId = "scrappanel" },
                     new RecipeItem(0.0f) { specificId = "plasticchunk" },
                     new RecipeItem(0.0f) { specificId = "plasticchunk" },
-                    new RecipeItem(0.0f) { specificId = "biochem", isLiquid = true, minimumCondition = 40.0f },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("nails"), destroyItem = false },
+                    new RecipeItem(0.0f) { specificId = "biochem", isLiquid = true, minimumCondition = 40.0f },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("cutting"), destroyItem = false },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("hammering"), destroyItem = false }
                 }
