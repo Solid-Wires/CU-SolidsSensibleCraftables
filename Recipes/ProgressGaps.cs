@@ -86,7 +86,7 @@ namespace SolidsSensibleCraftables
             RecipeRegistry.Register(new Recipe
             {
                 INT = 11,
-                category = Recipes.RecipeCategory.Utilities,
+                category = Recipes.RecipeCategory.Tools,
                 result = new RecipeResult { id = "claws" },
                 items = new List<RecipeItem>
                 {
