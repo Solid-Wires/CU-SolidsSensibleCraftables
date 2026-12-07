@@ -90,7 +90,7 @@ namespace SolidsSensibleCraftables
                 result = new RecipeResult { id = "claws" },
                 items = new List<RecipeItem>
                 {
-                    new RecipeItem(0.0f) { specificId = "scrapcube" },
+                    new RecipeItem(0.9f) { specificId = "scrapcube" },
                     new RecipeItem(0.0f) { specificId = "scrappanel" },
                     new RecipeItem(0.0f) { specificId = "scrappanel" },
                     new RecipeItem(0.0f) { specificId = "scrappanel" },
@@ -114,7 +114,7 @@ namespace SolidsSensibleCraftables
                 items = new List<RecipeItem>
                 {
                     new RecipeItem(0.33f) { specificId = "claws" },
-                    new RecipeItem(0.0f) { specificId = "scrapcube" },
+                    new RecipeItem(0.9f) { specificId = "scrapcube" },
                     new RecipeItem(0.0f) { specificId = "scrappanel" },
                     new RecipeItem(0.0f) { specificId = "scrappanel" },
                     new RecipeItem(0.0f) { specificId = "scrappanel" },
