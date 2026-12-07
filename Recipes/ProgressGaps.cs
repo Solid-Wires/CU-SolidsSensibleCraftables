@@ -78,7 +78,7 @@ namespace SolidsSensibleCraftables
                 }
             }, () => ModSettings.CraftableLighter);
 
-            // Ability to create the clawpack as an alternative digging tool in contrast to "makeshift digging tool"
+            // Ability to create the claw pack as an alternative digging tool in contrast to "makeshift digging tool"
             //  Really almost made alongside pickaxe and machete but good to make if you just can't make either at the moment
             // Based on its stats, it sits in between the two with higher durability, but do keep in mind that as an
             //  actual digging tool it loses its durability faster due to less single contact damage in contrast to pickaxe
@@ -99,6 +99,33 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(0.0f) { quality = new CraftingQuality("hammering"), destroyItem = false }
                 }
             }, () => ModSettings.CraftableClawPack);
+
+            // Ability to craft the climbing claws using a claw pack and technically making another one in the recipe
+            //  You can't just use claws that are about to break! It needs to be at least 1/3rds condition left to be
+            //  usable on the offhand. You unlock it alongside claw pack, however...
+            // This is quite expensive, but I think it's balanced considering how good it is to have infinite wall jumps
+            //  and it intuitively makes sense that you are just using two claw packs and cutting rubber to make them
+            //  wearable.
+            RecipeRegistry.Register(new Recipe
+            {
+                INT = 11,
+                category = Recipes.RecipeCategory.Utilities,
+                result = new RecipeResult { id = "climbingclaws" },
+                items = new List<RecipeItem>
+                {
+                    new RecipeItem(0.33f) { specificId = "claws" },
+                    new RecipeItem(0.0f) { specificId = "scrapcube" },
+                    new RecipeItem(0.0f) { specificId = "scrappanel" },
+                    new RecipeItem(0.0f) { specificId = "scrappanel" },
+                    new RecipeItem(0.0f) { specificId = "scrappanel" },
+                    new RecipeItem(0.0f) { specificId = "plasticchunk" },
+                    new RecipeItem(0.0f) { specificId = "plasticchunk" },
+                    new RecipeItem(0.0f) { specificId = "biochem", isLiquid = true, minimumCondition = 40.0f },
+                    new RecipeItem(0.0f) { quality = new CraftingQuality("nails"), destroyItem = false },
+                    new RecipeItem(0.0f) { quality = new CraftingQuality("cutting"), destroyItem = false },
+                    new RecipeItem(0.0f) { quality = new CraftingQuality("hammering"), destroyItem = false }
+                }
+            }, () => ModSettings.CraftableClimbingClaws);
         }
     }
 }
