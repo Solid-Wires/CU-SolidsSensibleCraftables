@@ -10,7 +10,7 @@ public class Plugin : BaseUnityPlugin
 {
     public const string ModGUID = "com.solidwires.sensiblecraftables";
     public const string ModName = "Solid's Sensible Craftables";
-    public const string ModVersion = "0.6.0";
+    public const string ModVersion = "0.6.1";
     public const bool LogVerbose = false;
 
     internal static new ManualLogSource Logger;
