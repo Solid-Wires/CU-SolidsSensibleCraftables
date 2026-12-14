@@ -30,22 +30,9 @@ namespace SolidsSensibleCraftables
                     items = new List<RecipeItem>
                     {
                         new RecipeItem(0.5f) { specificId = "aquapple" },
-                        new RecipeItem(0.0f) { quality = new CraftingQuality("cutting", 0.5f), destroyItem = false }
+                        new RecipeItem(0.0f) { quality = new CraftingQuality("cutting", 1.0f), destroyItem = false }
                     }
                 }, () => ModSettings.AquapplesToGWater);
-
-            // Opened stone fruit using a hammering tool instead of your mouth
-            RecipeRegistry.Register(new Recipe
-            {
-                INT = 1,
-                category = Recipes.RecipeCategory.Food,
-                result = new RecipeResult { id = "stonefruitopen" },
-                items = new List<RecipeItem>
-                {
-                    new RecipeItem(0.0f) { specificId = "stonefruitclosed" },
-                    new RecipeItem(0.0f) { quality = new CraftingQuality("hammering", 0.5f), destroyItem = false }
-                }
-            }, () => ModSettings.OpenStoneFruitWithTool);
 
             // Craftable medical sutures in a similar way to tweezers but requires string
             //  Just like tweezers the craft isn't perfect and it only crafts into 50% condition
