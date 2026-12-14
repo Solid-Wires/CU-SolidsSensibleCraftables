@@ -25,7 +25,7 @@ namespace SolidsSensibleCraftables
             RecipeRegistry.Register(new Recipe
                 {
                     INT = 1,
-                    category = Recipes.RecipeCategory.Food,
+                    category = Recipes.RecipeCategory.Materials,
                     result = new RecipeResult { id = "groundwater", isLiquid = true, resultCondition = 75.0f },
                     items = new List<RecipeItem>
                     {
