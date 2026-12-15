@@ -8,7 +8,6 @@ namespace SolidsSensibleCraftables
     {
         // Conveniences
         public static bool AquapplesToGWater;
-        public static bool OpenStoneFruitWithTool;
         public static bool CraftableSutures;
         public static bool FungusChunksToBiochem;
 
@@ -33,9 +32,6 @@ namespace SolidsSensibleCraftables
             ModOptionsRegistry.Register(ModOptionDefinition.Bool($"{SettingsGUID}.aquappletogwater", true)
                 .WithCategory(tab)
                 .OnApply(value => AquapplesToGWater = value));
-            ModOptionsRegistry.Register(ModOptionDefinition.Bool($"{SettingsGUID}.stonefruitwithtool", true)
-                .WithCategory(tab)
-                .OnApply(value => OpenStoneFruitWithTool = value));
             ModOptionsRegistry.Register(ModOptionDefinition.Bool($"{SettingsGUID}.craftablesutures", true)
                 .WithCategory(tab)
                 .OnApply(value => CraftableSutures = value));
