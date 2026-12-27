@@ -96,11 +96,10 @@ namespace SolidsSensibleCraftables
             RecipeRegistry.Register(new Recipe
             {
                 INT = 14,
-                category = Recipes.RecipeCategory.Utilities,
+                category = Recipes.RecipeCategory.Medicine,
                 result = new RecipeResult { id = "medkit", resultCondition = 0.5f },
                 items = new List<RecipeItem>
                 {
-                    new RecipeItem(0.0f) { specificId = "plasticchunk" },
                     new RecipeItem(0.0f) { specificId = "plasticchunk" },
                     new RecipeItem(0.0f) { specificId = "processedcopper" },
                     new RecipeItem(0.0f) { specificId = "scrappanel" },
@@ -110,6 +109,30 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(0.0f) { quality = new CraftingQuality("nails"), destroyItem = false },
                     new RecipeItem(0.0f) { specificId = "biochem", isLiquid = true, minimumCondition = 40.0f },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("hammering"), destroyItem = false },
+                }
+            }, () => ModSettings.CraftableBandolier);
+
+            // Ability to create the mp3 player.
+            //  A bit of a silly item, but I get why someone would like to at least be able to craft one. But
+            //  what would it actually take to create an mp3 player?
+            // I don't want to make it too difficult to craft since its not important to the game's progression
+            //  whatsoever. But I still want it to kind of make sense.
+            // Batteries not included.
+            // Only consumes a circuit board and wires. It only shaves off scrap metal and flexiglass since it's so tiny.
+            RecipeRegistry.Register(new Recipe
+            {
+                INT = 8,
+                category = Recipes.RecipeCategory.Utilities,
+                result = new RecipeResult { id = "mp3player" },
+                items = new List<RecipeItem>
+                {
+                    new RecipeItem(0.05f) { specificId = "scrapmetal", destroyItem = false },
+                    new RecipeItem(0.1f) { specificId = "flexiglass", destroyItem = false },
+                    new RecipeItem(0.3f) { specificId = "circuitboard",},
+                    new RecipeItem(0.0f) { specificId = "bundleofwires" },
+                    new RecipeItem(0.0f) { specificId = "biochem", isLiquid = true, minimumCondition = 5.0f },
+                    new RecipeItem(0.0f) { quality = new CraftingQuality("cutting", 0.5f), destroyItem = false },
+                    new RecipeItem(0.0f) { quality = new CraftingQuality("hammering", 0.5f), destroyItem = false },
                 }
             }, () => ModSettings.CraftableBandolier);
         }

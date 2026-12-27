@@ -142,7 +142,7 @@ namespace SolidsSensibleCraftables
                 result = new RecipeResult { id = "brokenbag", resultCondition = 0.05f },
                 items = new List<RecipeItem>
                 {
-                    new RecipeItem(0.9f) { specificId = "woodpanel" },
+                    new RecipeItem(0.0f) { specificId = "woodpanel" },
                     new RecipeItem(0.0f) { specificId = "woodpanel" },
                     new RecipeItem(0.0f) { specificId = "string" },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("cutting"), destroyItem = false },
