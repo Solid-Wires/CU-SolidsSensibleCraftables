@@ -85,6 +85,33 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(0.0f) { quality = new CraftingQuality("cutting"), destroyItem = false },
                 }
             }, () => ModSettings.CraftableBandolier);
+
+            // Ability to create the medkit.
+            //  Extremely powerful auxiliary storage item! But it doesn't feel late-game like grav bags are.
+            //  This storage item is really hard to balance.
+            //  The recipe you use to craft one cuts its durability in half to 2 hours, but pretty much performs
+            //   almost as well as the real thing.
+            // Why does it use processed copper? Because apparently copper has antimicrobial properties.
+            //  https://en.wikipedia.org/wiki/Antimicrobial_properties_of_copper
+            RecipeRegistry.Register(new Recipe
+            {
+                INT = 14,
+                category = Recipes.RecipeCategory.Utilities,
+                result = new RecipeResult { id = "medkit", resultCondition = 0.5f },
+                items = new List<RecipeItem>
+                {
+                    new RecipeItem(0.0f) { specificId = "plasticchunk" },
+                    new RecipeItem(0.0f) { specificId = "plasticchunk" },
+                    new RecipeItem(0.0f) { specificId = "processedcopper" },
+                    new RecipeItem(0.0f) { specificId = "scrappanel" },
+                    new RecipeItem(0.0f) { specificId = "scrappanel" },
+                    new RecipeItem(0.0f) { specificId = "scrappanel" },
+                    new RecipeItem(0.0f) { quality = new CraftingQuality("cutting"), destroyItem = false },
+                    new RecipeItem(0.0f) { quality = new CraftingQuality("nails"), destroyItem = false },
+                    new RecipeItem(0.0f) { specificId = "biochem", isLiquid = true, minimumCondition = 40.0f },
+                    new RecipeItem(0.0f) { quality = new CraftingQuality("hammering"), destroyItem = false },
+                }
+            }, () => ModSettings.CraftableBandolier);
         }
     }
 }

@@ -126,6 +126,32 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(0.0f) { quality = new CraftingQuality("hammering"), destroyItem = false }
                 }
             }, () => ModSettings.CraftableClimbingClaws);
+
+
+            // Ability to craft a very ripped bag so that you can craft the duffel bag
+            //  So the duffel bag you'll craft ends up actually costing 1 rope, 3 wood panels, 3 string, 2 canvases,
+            //  2 cutting quality, 0.5 nails quality, and 0.5 hammering quality. So it's a little bit even with the small
+            //  backpack but it does have a slightly higher capacity but it lasts for one less hour.
+            // Should you actually use this as an auxiliary storage, it will only last for 5 minutes with items in it.
+            // It's not supposed to replace the trash bag.
+            // All backpacks seem to be gated at INT 13, which is why I placed it here and not at INT 11 where duffel bag is.
+            RecipeRegistry.Register(new Recipe
+            {
+                INT = 13,
+                category = Recipes.RecipeCategory.Utilities,
+                result = new RecipeResult { id = "brokenbag", resultCondition = 0.05f },
+                items = new List<RecipeItem>
+                {
+                    new RecipeItem(0.9f) { specificId = "woodpanel" },
+                    new RecipeItem(0.0f) { specificId = "woodpanel" },
+                    new RecipeItem(0.0f) { specificId = "string" },
+                    new RecipeItem(0.0f) { quality = new CraftingQuality("cutting"), destroyItem = false },
+                    new RecipeItem(0.0f) { quality = new CraftingQuality("nails", 0.5f), destroyItem = false },
+                    new RecipeItem(0.0f) { specificId = "canvas" },
+                    new RecipeItem(0.0f) { specificId = "canvas" },
+                    new RecipeItem(0.0f) { quality = new CraftingQuality("hammering", 0.5f), destroyItem = false },
+                }
+            }, () => ModSettings.CraftableClimbingClaws);
         }
     }
 }
