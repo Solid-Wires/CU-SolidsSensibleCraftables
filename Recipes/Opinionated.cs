@@ -107,7 +107,7 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(0.0f) { specificId = "scrappanel" },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("cutting"), destroyItem = false },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("nails"), destroyItem = false },
-                    new RecipeItem(0.0f) { specificId = "biochem", isLiquid = true, minimumCondition = 40.0f },
+                    new RecipeItem(40.0f) { specificId = "biochem", isLiquid = true },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("hammering"), destroyItem = false },
                 }
             }, () => ModSettings.CraftableBandolier);
@@ -130,7 +130,7 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(0.1f) { specificId = "flexiglass", destroyItem = false },
                     new RecipeItem(0.3f) { specificId = "circuitboard",},
                     new RecipeItem(0.0f) { specificId = "bundleofwires" },
-                    new RecipeItem(0.0f) { specificId = "biochem", isLiquid = true, minimumCondition = 5.0f },
+                    new RecipeItem(5.0f) { specificId = "biochem", isLiquid = true },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("cutting", 0.5f), destroyItem = false },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("hammering", 0.5f), destroyItem = false },
                 }

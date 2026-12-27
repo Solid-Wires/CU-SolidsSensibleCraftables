@@ -67,7 +67,7 @@ namespace SolidsSensibleCraftables
                 {
                     new RecipeItem(0.0f) { specificId = "funguschunk" },
                     new RecipeItem(0.0f) { specificId = "funguschunk" },
-                    new RecipeItem(0.0f) { specificId = "biochem", isLiquid = true, minimumCondition = 40.0f }
+                    new RecipeItem(40.0f) { specificId = "biochem", isLiquid = true }
                 }
             }, () => ModSettings.FungusChunksToBiochem);
         }

@@ -31,7 +31,7 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(0.0f) { specificId = "string" },
                     new RecipeItem(0.0f) { specificId = "plasticchunk" },
                     new RecipeItem(0.0f) { specificId = "plasticchunk" },
-                    new RecipeItem(0.0f) { specificId = "biochem", isLiquid = true, minimumCondition = 10.0f },
+                    new RecipeItem(10.0f) { specificId = "biochem", isLiquid = true },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("cutting"), destroyItem = false },
                 }
             }, () => ModSettings.CraftableFannyPack);
@@ -49,7 +49,7 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(0.0f) { specificId = "plasticchunk" },
                     new RecipeItem(0.0f) { specificId = "plasticchunk" },
                     new RecipeItem(0.0f) { specificId = "plasticchunk" },
-                    new RecipeItem(0.0f) { specificId = "biochem", isLiquid = true, minimumCondition = 30.0f },
+                    new RecipeItem(30.0f) { specificId = "biochem", isLiquid = true },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("cutting"), destroyItem = false },
                 }
             }, () => ModSettings.CraftableTrashBag);
@@ -67,12 +67,12 @@ namespace SolidsSensibleCraftables
                 result = new RecipeResult { id = "lighter", resultCondition = 0.3f },
                 items = new List<RecipeItem>
                 {
-                    new RecipeItem(0.0f) { specificId = "oil", isLiquid = true, minimumCondition = 30.0f },
+                    new RecipeItem(30.0f) { specificId = "oil", isLiquid = true },
                     new RecipeItem(0.0f) { specificId = "string" },
                     new RecipeItem(0.0f) { specificId = "scraptube" },
                     new RecipeItem(0.0f) { specificId = "scrappanel" },
                     new RecipeItem(0.0f) { specificId = "scrappanel" },
-                    new RecipeItem(0.0f) { specificId = "biochem", isLiquid = true, minimumCondition = 10.0f },
+                    new RecipeItem(10.0f) { specificId = "biochem", isLiquid = true },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("cutting"), destroyItem = false },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("hammering"), destroyItem = false }
                 }
@@ -94,7 +94,7 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(0.0f) { specificId = "scrappanel" },
                     new RecipeItem(0.0f) { specificId = "scrappanel" },
                     new RecipeItem(0.0f) { specificId = "scrappanel" },
-                    new RecipeItem(0.0f) { specificId = "biochem", isLiquid = true, minimumCondition = 30.0f },
+                    new RecipeItem(30.0f) { specificId = "biochem", isLiquid = true },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("nails"), destroyItem = false },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("hammering"), destroyItem = false }
                 }
@@ -121,7 +121,7 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(0.0f) { specificId = "plasticchunk" },
                     new RecipeItem(0.0f) { specificId = "plasticchunk" },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("nails"), destroyItem = false },
-                    new RecipeItem(0.0f) { specificId = "biochem", isLiquid = true, minimumCondition = 40.0f },
+                    new RecipeItem(40.0f) { specificId = "biochem", isLiquid = true },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("cutting"), destroyItem = false },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("hammering"), destroyItem = false }
                 }
