@@ -74,7 +74,7 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(10.0f) { specificId = "biochem", isLiquid = true },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("opiate", 5.0f), isLiquid = true },
                 }
-            }, () => ModSettings.CraftableClimbingClaws);
+            }, () => ModSettings.CraftableAdhesiveBandages);
 
             // I would rather edit glowshrooms to drop glowfruit sometimes but I cannot figure out how to edit
             //  building drops without going to extreme measures

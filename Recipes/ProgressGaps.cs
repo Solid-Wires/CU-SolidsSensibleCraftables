@@ -36,8 +36,8 @@ namespace SolidsSensibleCraftables
                 }
             }, () => ModSettings.CraftableFannyPack);
 
-            // Ability to create the liquid pouch. Because some people like it for some reason. I suppose you could
-            //  say it's an alternative to the fanny pack, should be crafted in a similar way to the belt.
+            // Ability to create the liquid pouch. Because some people like it for some reason, but I can see why. 
+            //  I suppose you could say it's an alternative to the fanny pack, should be crafted in a similar way to the belt.
             // Literally identical to creating an IV bag but needs 2 additional plastic (total 8 in contrast to 6)
             //  so that you can store about 1000 mL of any liquid. Also doesn't use an injector.
             RecipeRegistry.Register(new Recipe
@@ -59,7 +59,7 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(30.0f) { specificId = "biochem", isLiquid = true },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("cutting"), destroyItem = false },
                 }
-            }, () => ModSettings.CraftableFannyPack);
+            }, () => ModSettings.CraftableLiquidPouch);
 
             // Ability to melt plastic and create a trash bag in case you still don't have any good auxiliary storage
             //  That way, you aren't stuck with foliage bags and at the mercy of bad RNG
@@ -175,7 +175,7 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(0.0f) { specificId = "canvas" },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("hammering", 0.5f), destroyItem = false },
                 }
-            }, () => ModSettings.CraftableClimbingClaws);
+            }, () => ModSettings.CraftableRippedBag);
         }
     }
 }

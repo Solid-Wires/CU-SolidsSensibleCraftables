@@ -110,7 +110,7 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(40.0f) { specificId = "biochem", isLiquid = true },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("hammering"), destroyItem = false },
                 }
-            }, () => ModSettings.CraftableBandolier);
+            }, () => ModSettings.CraftableMedkit);
 
             // Ability to create the mp3 player.
             //  A bit of a silly item, but I get why someone would like to at least be able to craft one. But
@@ -134,7 +134,7 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(0.0f) { quality = new CraftingQuality("cutting", 0.5f), destroyItem = false },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("hammering", 0.5f), destroyItem = false },
                 }
-            }, () => ModSettings.CraftableBandolier);
+            }, () => ModSettings.CraftableMP3Player);
         }
     }
 }
