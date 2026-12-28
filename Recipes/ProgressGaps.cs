@@ -21,7 +21,7 @@ namespace SolidsSensibleCraftables
             //  abdomen for various medical supplies and the like, similar to your belt. 
             RecipeRegistry.Register(new Recipe
             {
-                INT = 10,
+                INT = 11,
                 category = Recipes.RecipeCategory.Utilities,
                 result = new RecipeResult { id = "fannypack" },
                 items = new List<RecipeItem>
@@ -32,6 +32,31 @@ namespace SolidsSensibleCraftables
                     new RecipeItem(0.0f) { specificId = "plasticchunk" },
                     new RecipeItem(0.0f) { specificId = "plasticchunk" },
                     new RecipeItem(10.0f) { specificId = "biochem", isLiquid = true },
+                    new RecipeItem(0.0f) { quality = new CraftingQuality("cutting"), destroyItem = false },
+                }
+            }, () => ModSettings.CraftableFannyPack);
+
+            // Ability to create the liquid pouch. Because some people like it for some reason. I suppose you could
+            //  say it's an alternative to the fanny pack, should be crafted in a similar way to the belt.
+            // Literally identical to creating an IV bag but needs 2 additional plastic (total 8 in contrast to 6)
+            //  so that you can store about 1000 mL of any liquid. Also doesn't use an injector.
+            RecipeRegistry.Register(new Recipe
+            {
+                INT = 11,
+                category = Recipes.RecipeCategory.Utilities,
+                result = new RecipeResult { id = "liquidpouch" },
+                items = new List<RecipeItem>
+                {
+                    new RecipeItem(0.0f) { specificId = "rope" },
+                    new RecipeItem(0.0f) { specificId = "string" },
+                    new RecipeItem(0.0f) { specificId = "string" },
+                    new RecipeItem(0.0f) { specificId = "woodpanel" },
+                    new RecipeItem(0.0f) { specificId = "plasticchunk" },
+                    new RecipeItem(0.0f) { specificId = "plasticchunk" },
+                    new RecipeItem(0.0f) { specificId = "flexiglass" },
+                    new RecipeItem(0.0f) { specificId = "flexiglass" },
+                    new RecipeItem(0.0f) { specificId = "flexiglass" },
+                    new RecipeItem(30.0f) { specificId = "biochem", isLiquid = true },
                     new RecipeItem(0.0f) { quality = new CraftingQuality("cutting"), destroyItem = false },
                 }
             }, () => ModSettings.CraftableFannyPack);
