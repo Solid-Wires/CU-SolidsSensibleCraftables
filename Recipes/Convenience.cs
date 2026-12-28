@@ -51,6 +51,31 @@ namespace SolidsSensibleCraftables
                 }
             }, () => ModSettings.CraftableSutures);
 
+            // Ability to craft adhesive bandages
+            // I mean it's way better than a ripped dressing if you intend to use all 7 uses. It DOES stack.
+            // AND it's COMBINABLE with other adhesive bandages!!!
+            //  Which would be -0.63L/m bleeding, +21 skin health - this is applied through a VERY short duration.
+            // Okay, so if I cut the durability in a quarter so that it's more obnoxious to craft then it will
+            //  instead turn out to be -0.18L/m bleeding, +6 skin health on 2 uses
+            // So now only slightly better than a ripped dressing if used on a single limb. But remember - it doesn't
+            //  heal fractures. Though it's a bit too powerful on restoring skin health still.
+            // Biochem is adhesive. So.. I guess we could use that? 5 mL per use. May have something to do with
+            //  affecting the durability of the craft for your lore explanation of its inefficiency.
+            // Also requires at least 5 opiate quality since it reduces pain and sure, maybe its involved in skin health.
+            // 7 INT is when you start discovering opium, so I think it's fine where it is but idk.
+            RecipeRegistry.Register(new Recipe
+            {
+                INT = 6,
+                category = Recipes.RecipeCategory.Medicine,
+                result = new RecipeResult { id = "adhesivebandage", resultCondition = 0.25f },
+                items = new List<RecipeItem>
+                {
+                    new RecipeItem(0.9f) { specificId = "rippeddressing" },
+                    new RecipeItem(10.0f) { specificId = "biochem", isLiquid = true },
+                    new RecipeItem(0.0f) { quality = new CraftingQuality("opiate", 5.0f), isLiquid = true },
+                }
+            }, () => ModSettings.CraftableClimbingClaws);
+
             // I would rather edit glowshrooms to drop glowfruit sometimes but I cannot figure out how to edit
             //  building drops without going to extreme measures
             // So instead, you can duplicate just a little bit of biochem fluid using fungus chunks. However, the

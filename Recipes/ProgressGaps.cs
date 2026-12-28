@@ -127,7 +127,6 @@ namespace SolidsSensibleCraftables
                 }
             }, () => ModSettings.CraftableClimbingClaws);
 
-
             // Ability to craft a very ripped bag so that you can craft the duffel bag
             //  So the duffel bag you'll craft ends up actually costing 1 rope, 3 wood panels, 3 string, 2 canvases,
             //  2 cutting quality, 0.5 nails quality, and 0.5 hammering quality. So it's a little bit even with the small
